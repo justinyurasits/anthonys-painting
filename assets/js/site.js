@@ -174,6 +174,14 @@
     });
   }
 
+  /* ---------- Footer: MA HIC registration ----------
+     The line stays hidden until a number is typed into [data-hic-number]. */
+  var hic = document.querySelector("[data-hic]");
+  if (hic) {
+    var num = hic.querySelector("[data-hic-number]");
+    if (num && num.textContent.trim()) hic.hidden = false;
+  }
+
   /* ---------- Contact form ---------- */
   var form = document.querySelector("[data-contact-form]");
   var success = document.querySelector("[data-form-success]");
