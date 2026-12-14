@@ -1,0 +1,4 @@
+# Review build: keep all crawlers out.
+# TODO(launch): remove this file (and the noindex meta tags in each page) before going live.
+User-agent: *
+Disallow: /

@@ -1,0 +1,6 @@
+# Working files: source PDF and the raw extraction (not part of the site)
+source/
+extract/
+
+# macOS
+.DS_Store
