@@ -784,6 +784,10 @@ p:last-child { margin-bottom: 0; }
 }
 .about-photo { margin: 0; }
 .about-photo img { width: 100%; max-width: 30rem; }
+.about-family { margin: 2rem 0 0; max-width: 24rem; }
+.about-family img { width: 100%; }
+.about-family figcaption { margin-top: 0.75rem; color: var(--blue-gray); font-size: 0.9375rem; }
+@media (min-width: 860px) { .about-family { max-width: 16rem; } }
 .pull-quote {
   margin: 1.5rem 0 0;
   color: var(--gold);
@@ -840,6 +844,9 @@ p:last-child { margin-bottom: 0; }
 @media (min-width: 900px) {
   .contact-grid { grid-template-columns: 0.8fr 1.2fr; gap: clamp(2.5rem, 6vw, 5rem); }
 }
+.contact-direct { margin: 1.25rem 0 0; color: var(--ink); font-size: 1.0625rem; }
+.contact-call { width: 100%; margin-top: 1.25rem; }
+@media (min-width: 600px) { .contact-call { width: auto; } }
 .contact-details {
   margin: 0;
   color: var(--ink);
@@ -1102,7 +1109,6 @@ p:last-child { margin-bottom: 0; }
 }
 .footer-bar p { margin: 0; }
 .footer-legal { display: grid; gap: 0.25rem; }
-.footer-license[hidden] { display: none; }
 .footer-services {
   color: var(--white);
   font-size: 0.75rem;

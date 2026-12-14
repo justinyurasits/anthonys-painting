@@ -4,3 +4,6 @@ extract/
 
 # macOS
 .DS_Store
+
+# Private notes (copy comparison, PDFs for Anderson): never published
+notes/
